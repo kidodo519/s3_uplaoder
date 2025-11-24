@@ -1,0 +1,9 @@
+﻿s3_info:
+  bucket_name: onsen-jasper-importer-prod-data-kinokuniya
+  access_key_id: 'xxxx'
+  secret_access_key: 'xxxx'
+  file_name: 'pms-reservations/紀伊乃国屋_'
+
+csv:
+  input_directory: csv
+  output_directory: processed-csv
